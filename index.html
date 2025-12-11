@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ЛР 3 — Дата та час в JavaScript</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; line-height: 1.5; }
+    h1, h2 { text-align: center; }
+    section { border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin-bottom: 20px; }
+    button { margin: 4px 4px 4px 0; padding: 6px 12px; cursor: pointer; }
+    .output { margin-top: 8px; background: #f7f7f7; padding: 8px; border-radius: 4px; white-space: pre-wrap; }
+    label { display: block; margin: 4px 0; }
+    input[type="date"], input[type="datetime-local"], input[type="number"] { padding: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Лабораторна робота №3 — Об’єкт Date</h1>
+
+  <section id="task1">
+    <h2>Завдання 1. Різниця між датами</h2>
+    <label>
+      Оберіть дату та час кінцевої події:
+      <input type="datetime-local" id="targetDateTime">
+    </label>
+    <button id="calcDiff">Порахувати різницю між поточним часом та обраною датою</button>
+    <button id="toNewYear">Скільки залишилось до Нового року</button>
+    <div id="out1" class="output"></div>
+  </section>
+
+  <section id="task2">
+    <h2>Завдання 2. Форматування дати</h2>
+    <button id="showNowFormats">Показати поточну дату в різних локалях</button>
+    <div id="out2" class="output"></div>
+  </section>
+
+  <section id="task3">
+    <h2>Завдання 3. П’ятниця 13-го</h2>
+    <label>
+      Рік:
+      <input type="number" id="yearInput" value="2024">
+    </label>
+    <button id="findFridays">Показати всі місяці, де 13-го — п’ятниця</button>
+    <div id="out3" class="output"></div>
+  </section>
+
+  <section id="indiv">
+    <h2>Індивідуальні завдання</h2>
+    <button id="showCustomDate">1) Показати дату 20.02.2021 03:12</button>
+    <button id="showWeekDay">2) Показати день тижня для введеної дати</button>
+    <label>
+      Дата для визначення дня тижня:
+      <input type="date" id="weekDayDate">
+    </label>
+    <button id="showLastDay">3) Останній день місяця</button>
+    <label>
+      Рік:
+      <input type="number" id="lastDayYear" value="2024">
+    </label>
+    <label>
+      Місяць (0–11):
+      <input type="number" id="lastDayMonth" value="1">
+    </label>
+    <button id="showSecondsToTomorrow">4) Секунд до завтра</button>
+    <button id="showFormattedDates">5) Приклади formatDate() для різних дат</button>
+    <div id="outInd" class="output"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
